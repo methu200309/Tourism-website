@@ -155,7 +155,6 @@ body {
     justify-content:space-around;
     align-items:center;
     padding: 30px 40px;
-    
     gap: 25px;
    
 }
@@ -166,6 +165,9 @@ body {
     border: 1px solid #ddd;
     border-radius: 10px;
     background-color: hwb(155 37% 17%);
+}
+.section:hover{
+    background-color:hwb(155 13% 33%);
 }
 .icon{
     font-size: 35px;
