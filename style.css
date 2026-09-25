@@ -55,8 +55,8 @@ body{
 
 }
 .hero-content{
-    max-width:58px;
-    margin-bottom:15px;
+    max-width:600px;
+    color:white;
 }
 .hero-content h1{
     font-size:58px;
@@ -91,6 +91,11 @@ body{
 .popular h2{
     font-size:30px;
     margin-bottom:35px;
+}
+.destination-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
 }
 .destination-card{
     overflow:hidden;
