@@ -92,3 +92,154 @@ body{
     font-size:30px;
     margin-bottom:35px;
 }
+.destination-card{
+    overflow:hidden;
+}
+.destination-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:7px;
+    transition:0.4s;
+}
+.destination-card img:hover{
+    transform:scale(1.05);
+}
+.destination-card h3{
+    margin-top:12px;
+    font-size:18px;
+}
+.features{
+    margin:20px 6% 70px;
+    padding:50px 20px;
+    background-color: #faf8f1;
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+}
+.feature-box{
+    width:30%;
+    padding:20px;
+}
+.feature-box i{
+    font-size:35px;
+    color:#063b46;
+    margin-bottom:18px;
+    transition:0.3s;
+}
+.feature-box:hover i{
+    transform:scale(1.2);
+}
+.feature-box h3{
+    margin-bottom:10px;
+
+}
+.feature-box p{
+    color:#666;
+}
+.footer{
+    background-color: #063b46;
+    color:white;
+    padding:35px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.footer-logo{
+    font-size:23px;
+    font-weight:bold;
+    font-style:italic;
+}
+.social{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+.social a{
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+.social a:hover{
+    color:#f3d98b;
+    transform:translateY(-3px);
+}
+.copyright{
+    background-color: #052f38;
+    color:#cccccc;
+    text-align:center;
+    padding:12px;
+    font-size:13px;
+}
+@media (max-width: 900px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .hero {
+        min-height: 500px;
+    }
+    .hero-content h1 {
+        font-size: 45px;
+    }
+    .destination-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+
+    .header {
+        padding: 20px;
+    }
+    .logo {
+        font-size: 23px;
+    }
+    .navbar {
+        gap: 12px;
+    }
+    .navbar a {
+        font-size: 13px;
+    }
+
+.hero {
+        min-height: 480px;
+        padding: 40px 25px;
+        background-position: center;
+    }
+    .hero-content h1 {
+        font-size: 38px;
+    }
+    .hero-content h3 {
+        font-size: 20px;
+    }
+    .hero-content p {
+        font-size: 15px;
+    }
+     .destination-container {
+        grid-template-columns: 1fr;
+    }
+    .destination-card img {
+        height: 230px;
+    }
+    .features {
+        flex-direction: column;
+    }
+    .feature-box {
+        width: 100%;
+    }
+     .footer {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+}
+
+
+
+
