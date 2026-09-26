@@ -246,74 +246,305 @@ body{
 }
 .destination-banner{
     width:100%;
-    min-height:400px;
+    height:350px;
+
     background-image:
-     linear-gradient(
+    linear-gradient(
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("g5.jpg");
+    url("destination-banner.jpg");
+
     background-size:cover;
     background-position:center;
+
     display:flex;
     justify-content:center;
     align-items:center;
     text-align:center;
-
 }
+
 .destination-title{
     color:white;
 }
+
 .destination-title h1{
-    font-size:50px;
-    margin-bottom:15px;
+    font-size:45px;
+    margin-bottom:10px;
 }
+
 .destination-title p{
     font-size:18px;
 }
+
+
+/* Destination Places */
+
 .places{
     width:88%;
     margin:auto;
-    padding:70px 0;
+    padding:60px 0;
+
     display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:40px;
+    grid-template-columns:repeat(3, 1fr);
+    gap:35px;
 }
+
 .place{
-    padding-bottom:20px;
+    padding:15px;
+    background-color:#ffffff;
+    border:1px solid #eeeeee;
+    border-radius:8px;
 }
+
+
+/* All destination images have same size */
+
 .place img{
     width:100%;
-    height:auto;
+    height:250px;
+
+    object-fit:contain;
+
     display:block;
-    border-radius:8px;
+
+    background-color:#f3f3f3;
+    border-radius:6px;
+
     transition:0.3s;
 }
+
 .place img:hover{
-    opacity:0.8s;
+    opacity:0.8;
 }
+
 .place h2{
     color:#063b46;
-    margin-top: 15px;
-    margin-bottom:10px;
-    font-size:22px;
+    font-size:21px;
+    margin-top:15px;
+    margin-bottom:8px;
 }
-.place a{
-    color:#08796f;
-    text-decoration:none;
-    font-weight:bold;
-}
+
 .place p{
     color:#555;
     font-size:15px;
     line-height:1.6;
     margin-bottom:12px;
 }
+
 .place a{
     color:#08796f;
     text-decoration:none;
     font-weight:bold;
 }
+
 .place a:hover{
     color:#063b46;
+}
+
+
+/* Destination Responsive */
+
+@media (max-width:900px){
+
+    .places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width:600px){
+
+    .destination-banner{
+        height:280px;
+    }
+
+    .destination-title h1{
+        font-size:36px;
+    }
+
+    .places{
+        width:90%;
+        grid-template-columns:1fr;
+        padding:40px 0;
+    }
+
+    .place img{
+        height:230px;
+    }
+
+}
+
+
+.historical-banner{
+    width:100%;
+    height:350px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("history-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.historical-title{
+    color:white;
+}
+
+.historical-title h1{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+.historical-title p{
+    font-size:18px;
+}
+
+
+
+
+.historical-places{
+    width:80%;
+    max-width:1100px;
+    margin:auto;
+    padding:60px 0;
+}
+
+.historical-place{
+    display:flex;
+    align-items:center;
+    gap:40px;
+
+    margin-bottom:50px;
+    padding-bottom:40px;
+
+    border-bottom:1px solid #dddddd;
+}
+
+
+
+.historical-image{
+    width:45%;
+}
+
+.historical-image img{
+    width:100%;
+    height:280px;
+
+    object-fit:contain;
+
+    display:block;
+
+    background-color:#f3f3f3;
+    border-radius:8px;
+
+    transition:0.3s;
+}
+
+.historical-image img:hover{
+    opacity:0.8;
+}
+
+
+
+
+.historical-text{
+    width:55%;
+}
+
+.historical-text h2{
+    color:#063b46;
+    font-size:27px;
+    margin-bottom:12px;
+}
+
+.historical-text p{
+    color:#555;
+    font-size:15px;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.historical-text h3{
+    color:#1b8257;
+    font-size:17px;
+    margin-bottom:10px;
+}
+
+.historical-text ul{
+    margin-left:20px;
+}
+
+.historical-text li{
+    color:#444;
+    font-size:15px;
+    margin-bottom:7px;
+}
+
+
+
+@media (max-width:900px){
+
+    .historical-places{
+        width:88%;
+    }
+
+    .historical-place{
+        gap:30px;
+    }
+
+    .historical-image img{
+        height:240px;
+    }
+
+}
+
+
+@media (max-width:600px){
+
+    .historical-banner{
+        height:280px;
+    }
+
+    .historical-title h1{
+        font-size:35px;
+    }
+
+    .historical-title p{
+        font-size:15px;
+    }
+
+    .historical-places{
+        width:90%;
+        padding:40px 0;
+    }
+
+    .historical-place{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:25px;
+    }
+
+    .historical-image{
+        width:100%;
+    }
+
+    .historical-image img{
+        height:230px;
+    }
+
+    .historical-text{
+        width:100%;
+    }
+
 }
