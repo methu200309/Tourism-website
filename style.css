@@ -117,7 +117,7 @@ body{
 .features{
     margin:20px 6% 70px;
     padding:50px 20px;
-    background-color: #faf8f1;
+    background-color: #1b8257;
     display:flex;
     justify-content:space-around;
     text-align:center;
@@ -128,7 +128,7 @@ body{
 }
 .feature-box i{
     font-size:35px;
-    color:#063b46;
+    color:black;
     margin-bottom:18px;
     transition:0.3s;
 }
@@ -140,7 +140,7 @@ body{
 
 }
 .feature-box p{
-    color:#666;
+    color:white;
 }
 .footer{
     background-color: #063b46;
@@ -244,7 +244,41 @@ body{
         text-align: center;
     }
 }
+.destination-banner{
+    width:100%;
+    min-height:400px;
+    background-image:
+     linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("g5.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
 
-
-
-
+}
+.destination-title{
+    color:white;
+}
+.destination-title h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+.destination-title p{
+    font-size:18px;
+}
+.places{
+    width:88%;
+    margin:auto;
+    padding:70px 0;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+}
+.place{
+    padding-bottom:20px;
+}
