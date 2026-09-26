@@ -282,3 +282,38 @@ body{
 .place{
     padding-bottom:20px;
 }
+.place img{
+    width:100%;
+    height:auto;
+    display:block;
+    border-radius:8px;
+    transition:0.3s;
+}
+.place img:hover{
+    opacity:0.8s;
+}
+.place h2{
+    color:#063b46;
+    margin-top: 15px;
+    margin-bottom:10px;
+    font-size:22px;
+}
+.place a{
+    color:#08796f;
+    text-decoration:none;
+    font-weight:bold;
+}
+.place p{
+    color:#555;
+    font-size:15px;
+    line-height:1.6;
+    margin-bottom:12px;
+}
+.place a{
+    color:#08796f;
+    text-decoration:none;
+    font-weight:bold;
+}
+.place a:hover{
+    color:#063b46;
+}
