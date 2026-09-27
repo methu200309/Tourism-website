@@ -567,3 +567,78 @@ body{
     align-items:center;
     text-align:center;
 }
+.beach-title{
+    color:white;
+
+}
+.beach-title h1{
+    font-size:45px;
+    margin-bottom:10px;
+}
+.beach-title p{
+    font-size:18px;
+}
+.beach-places{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:35px;
+}
+.beach-card{
+    padding:15px;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    background-color:white;
+}
+.beach-card img{
+     width:100%;
+    height:250px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+.beach-card img:hover{
+    opacity:0.8;
+}
+.beach-card h2{
+    color:#063b46;
+    font-size:21px;
+    margin-bottom:15px;
+    margin-bottom:8px;
+}
+.beach-card p{
+    color:#555;
+    font-size:15px;
+    line-height:1.6;
+}
+@media (max-width:900px){
+    .beach-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+}
+@media (max-width:600px){
+
+    .beach-banner{
+        height:280px;
+    }
+    .beach-title h1{
+        font-size:36px;
+    }
+    .beach-title p{
+        font-size:15px;
+    }
+    .beach-places{
+        width:90%;
+        grid-template-columns:1fr;
+        padding:40px 0;
+    }
+    .beach-card img{
+        height:230px;
+    }
+
+}
