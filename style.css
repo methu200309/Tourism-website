@@ -548,3 +548,22 @@ body{
     }
 
 }
+.beach-banner{
+    width:100%;
+    height:350px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.20),
+        rgba(0,0,0,0.20)
+    ),
+    url("beach-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
