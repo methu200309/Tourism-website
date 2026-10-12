@@ -253,7 +253,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("destination-banner.jpg");
+    url("destination.jpg");
 
     background-size:cover;
     background-position:center;
@@ -278,8 +278,6 @@ body{
 }
 
 
-/* Destination Places */
-
 .places{
     width:88%;
     margin:auto;
@@ -297,8 +295,6 @@ body{
     border-radius:8px;
 }
 
-
-/* All destination images have same size */
 
 .place img{
     width:100%;
@@ -341,9 +337,6 @@ body{
 .place a:hover{
     color:#063b46;
 }
-
-
-/* Destination Responsive */
 
 @media (max-width:900px){
 
@@ -765,22 +758,28 @@ body{
 .ella-banner{
     width:100%;
     height:400px;
-     background-image:
+
+    background-image:
     linear-gradient(
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
     url("ella-banner.jpg");
+
     background-size:cover;
     background-position:center;
+
     display:flex;
-    justify-content: center;
+    justify-content:center;
     align-items:center;
+
     text-align:center;
 }
+
 .ella-title{
     color:white;
 }
+
 .ella-title h1{
     font-size:48px;
     margin-bottom:10px;
@@ -788,155 +787,234 @@ body{
 .ella-title p{
     font-size:18px;
 }
+
 .ella-about{
     width:75%;
     max-width:900px;
     margin:50px auto;
     text-align:center;
 }
+
 .ella-about h2{
     color:#063b46;
     font-size:30px;
     margin-bottom:15px;
 }
-.ella about p{
+
+.ella-about p{
     color:#555;
     font-size:16px;
     line-height:1.8;
 }
-.ella section{
+
+.ella-section{
     width:88%;
     margin:auto;
     padding:30px 0 60px;
 }
+
 .ella-section > h2{
     color:#063b46;
     font-size:30px;
     text-align:center;
     margin-bottom:35px;
 }
+
 .ella-places{
     display:grid;
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(3, 1fr);
     gap:30px;
 }
+
 .ella-card{
-    border:1px solid #eeeeee;
-    padding:15px;
-    border-radius:8px;
     background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
 }
-.ella card img{
+
+.ella-card img{
     width:100%;
     height:220px;
     object-fit:contain;
+    display:block;
     background-color:#f3f3f3;
     border-radius:6px;
     transition:0.3s;
 }
+
 .ella-card img:hover{
     opacity:0.8;
 }
+
 .ella-card h3{
     color:#063b46;
     margin-top:15px;
     margin-bottom:8px;
 }
+
 .ella-card p{
     color:#555;
     font-size:14px;
     line-height:1.6;
 }
+
+.ella-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
 .ella-activities h2{
     color:#063b46;
     font-size:30px;
     margin-bottom:35px;
 }
+
 .activity-box{
     display:grid;
-    grid-template-columns:repeat(4,1fr);
+    grid-template-columns:repeat(4, 1fr);
     gap:25px;
 }
+
 .activity-box div{
     background-color:white;
     padding:30px 15px;
     border-radius:8px;
 }
+
 .activity-box i{
     color:#1b8257;
     font-size:30px;
     margin-bottom:15px;
 }
+
 .activity-box h3{
     color:#063b46;
     margin-bottom:8px;
 }
+
 .activity-box p{
     color:#555;
     font-size:14px;
+    line-height:1.5;
 }
 .ella-hotels{
     width:88%;
     margin:auto;
     padding:60px 0;
 }
+
 .ella-hotels > h2{
-    text-align:center;
     color:#063b46;
     font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.hotel-intro{
+    text-align:center;
+    color:#666;
     margin-bottom:35px;
 }
+
 .hotel-container{
     display:grid;
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(2, 1fr);
     gap:30px;
 }
+
 .hotel-card{
-    padding:15px;
     border:1px solid #eeeeee;
     border-radius:8px;
+    padding:15px;
+    background-color:white;
 }
+
 .hotel-card img{
     width:100%;
-    height:220px;
+    height:240px;
     object-fit:contain;
+    display:block;
     background-color:#f3f3f3;
     border-radius:6px;
+    transition:0.3s;
 }
+
+.hotel-card img:hover{
+    opacity:0.8;
+}
+
 .hotel-card h3{
     color:#063b46;
-    margin:15px 0 8px;
+    font-size:20px;
+    margin-top:15px;
+    margin-bottom:8px;
 }
+.hotel-rating{
+    margin-bottom:12px;
+    color:#e6a700;
+}
+
+.hotel-rating span{
+    color:#555;
+    font-size:14px;
+    margin-left:7px;
+}
+
 .hotel-card p{
     color:#555;
     font-size:14px;
     line-height:1.6;
-    margin-bottom:8px;
+    margin-bottom:10px;
 }
-.hotel-card i{
+
+.hotel-location i{
     color:#1b8257;
+    margin-right:5px;
+}
+
+.map-btn{
+    display:inline-block;
+    margin-top:5px;
+    padding:9px 15px;
+    background-color:#1b8257;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:14px;
+}
+.map-btn i{
+    margin-right:5px;
+}
+.map-btn:hover{
+    background-color:#063b46;
 }
 .ella-travel{
     background-color:#f5f7f6;
     padding:55px 6%;
 }
-.ella-travel >h2{
-    text-align:center;
+
+.ella-travel > h2{
     color:#063b46;
     font-size:30px;
+    text-align:center;
     margin-bottom:35px;
 }
+
 .travel-container{
     display:grid;
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(3, 1fr);
     gap:25px;
 }
+
 .travel-box{
-    background-color: white;
+    background-color:white;
     text-align:center;
     padding:30px 15px;
     border-radius:8px;
 }
+
 .travel-box i{
     color:#1b8257;
     font-size:28px;
@@ -946,8 +1024,11 @@ body{
     color:#063b46;
     margin-bottom:8px;
 }
+
 .travel-box p{
     color:#555;
+    font-size:14px;
+    line-height:1.5;
 }
 .back-button{
     text-align:center;
@@ -955,17 +1036,24 @@ body{
 }
 .back-button a{
     display:inline-block;
-    background-color: #063b46;
+    background-color:#063b46;
     color:white;
     text-decoration:none;
     padding:12px 25px;
     border-radius:5px;
-
+    transition:0.3s;
 }
+
 .back-button a:hover{
     background-color:#1b8257;
 }
+
+.back-button i{
+    margin-right:7px;
+}
+
 @media (max-width:900px){
+
     .ella-places{
         grid-template-columns:repeat(2, 1fr);
     }
@@ -975,13 +1063,19 @@ body{
     .hotel-container{
         grid-template-columns:repeat(2, 1fr);
     }
+
 }
+
 @media (max-width:600px){
+
     .ella-banner{
         height:300px;
     }
     .ella-title h1{
         font-size:38px;
+    }
+    .ella-title p{
+        font-size:15px;
     }
     .ella-about{
         width:90%;
@@ -998,4 +1092,3354 @@ body{
     .travel-container{
         grid-template-columns:1fr;
     }
+    .ella-card img{
+        height:210px;
+    }
+    .hotel-card img{
+        height:220px;
+    }
+}
+
+.nuwara-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("nuwara-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.nuwara-title{
+    color:white;
+}
+
+.nuwara-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.nuwara-title p{
+    font-size:18px;
+}
+
+
+/* About */
+
+.nuwara-about{
+    width:75%;
+    max-width:900px;
+
+    margin:50px auto;
+
+    text-align:center;
+}
+
+.nuwara-about h2{
+    color:#063b46;
+    font-size:30px;
+
+    margin-bottom:15px;
+}
+
+.nuwara-about p{
+    color:#555;
+
+    font-size:16px;
+    line-height:1.8;
+}
+
+
+/* Places */
+
+.nuwara-section{
+    width:88%;
+
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.nuwara-section > h2{
+    color:#063b46;
+
+    font-size:30px;
+    text-align:center;
+
+    margin-bottom:35px;
+}
+
+.nuwara-places{
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:30px;
+}
+
+.nuwara-card{
+    background-color:white;
+
+    border:1px solid #eeeeee;
+    border-radius:8px;
+
+    padding:15px;
+}
+
+.nuwara-card img{
+    width:100%;
+    height:220px;
+
+    object-fit:contain;
+
+    display:block;
+
+    background-color:#f3f3f3;
+
+    border-radius:6px;
+
+    transition:0.3s;
+}
+
+.nuwara-card img:hover{
+    opacity:0.8;
+}
+
+.nuwara-card h3{
+    color:#063b46;
+
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.nuwara-card p{
+    color:#555;
+
+    font-size:14px;
+    line-height:1.6;
+}
+
+.nuwara-activities{
+    background-color:#f5f7f6;
+
+    padding:55px 6%;
+
+    text-align:center;
+}
+.nuwara-activities h2{
+    color:#063b46;
+
+    font-size:30px;
+
+    margin-bottom:35px;
+}
+.nuwara-hotels{
+    width:88%;
+
+    margin:auto;
+
+    padding:60px 0;
+}
+.nuwara-hotels > h2{
+    color:#063b46;
+
+    font-size:30px;
+
+    text-align:center;
+
+    margin-bottom:10px;
+}
+.nuwara-travel{
+    background-color:#f5f7f6;
+
+    padding:55px 6%;
+}
+.nuwara-travel > h2{
+    color:#063b46;
+
+    font-size:30px;
+
+    text-align:center;
+
+    margin-bottom:35px;
+}
+
+@media (max-width:900px){
+    .nuwara-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+@media (max-width:600px){
+    .nuwara-banner{
+        height:300px;
+    }
+    .nuwara-title h1{
+        font-size:36px;
+    }
+    .nuwara-title p{
+        font-size:15px;
+    }
+    .nuwara-about{
+        width:90%;
+    }
+    .nuwara-places{
+        grid-template-columns:1fr;
+    }
+    .nuwara-card img{
+        height:210px;
+    }
+}
+.trinco-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("trinco-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+.trinco-title{
+    color:white;
+}
+.trinco-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+.trinco-title p{
+    font-size:18px;
+}
+.trinco-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+.trinco-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+.trinco-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.trinco-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+.trinco-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+.trinco-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+.trinco-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+.trinco-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+.trinco-card img:hover{
+    opacity:0.8;
+}
+.trinco-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+.trinco-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+.trinco-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+.trinco-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.trinco-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.trinco-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+.trinco-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+.trinco-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+@media (max-width:900px){
+    .trinco-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+@media (max-width:600px){
+    .trinco-banner{
+        height:300px;
+    }
+    .trinco-title h1{
+        font-size:36px;
+    }
+    .trinco-title p{
+        font-size:15px;
+    }
+    .trinco-about{
+        width:90%;
+    }
+    .trinco-places{
+        grid-template-columns:1fr;
+    }
+    .trinco-card img{
+        height:210px;
+    }
+}
+.galle-banner{
+    width:100%;
+    height:400px;
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("galle-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.galle-title{
+    color:white;
+}
+.galle-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+.galle-title p{
+    font-size:18px;
+}
+.galle-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+.galle-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+.galle-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.galle-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+.galle-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+.galle-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+.galle-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+.galle-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+.galle-card img:hover{
+    opacity:0.8;
+}
+.galle-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+.galle-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+.galle-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+.galle-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.galle-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+.galle-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+.galle-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+.galle-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+@media (max-width:900px){
+    .galle-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+}
+@media (max-width:600px){
+    .galle-banner{
+        height:300px;
+    }
+    .galle-title h1{
+        font-size:36px;
+    }
+    .galle-title p{
+        font-size:15px;
+    }
+    .galle-about{
+        width:90%;
+    }
+    .galle-places{
+        grid-template-columns:1fr;
+    }
+    .galle-card img{
+        height:210px;
+    }
+
+}
+.jaffna-banner{
+    width:100%;
+    height:400px;
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("jaffna-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.jaffna-title{
+    color:white;
+}
+.jaffna-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+.jaffna-title p{
+    font-size:18px;
+}
+.jaffna-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+.jaffna-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+.jaffna-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.jaffna-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+.jaffna-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+.jaffna-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+.jaffna-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.jaffna-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+.jaffna-card img:hover{
+    opacity:0.8;
+}
+.jaffna-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+.jaffna-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+.jaffna-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+.jaffna-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.jaffna-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+.jaffna-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+.jaffna-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+.jaffna-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+@media (max-width:900px){
+    .jaffna-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+@media (max-width:600px){
+    .jaffna-banner{
+        height:300px;
+    }
+    .jaffna-title h1{
+        font-size:36px;
+    }
+
+    .jaffna-title p{
+        font-size:15px;
+    }
+
+    .jaffna-about{
+        width:90%;
+    }
+
+    .jaffna-places{
+        grid-template-columns:1fr;
+    }
+
+    .jaffna-card img{
+        height:210px;
+    }
+
+}
+.mirissa-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("mirissa-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.mirissa-title{
+    color:white;
+}
+.mirissa-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+.mirissa-title p{
+    font-size:18px;
+}
+.mirissa-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+.mirissa-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+.mirissa-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.mirissa-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+.mirissa-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+.mirissa-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+.mirissa-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+.mirissa-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+.mirissa-card img:hover{
+    opacity:0.8;
+}
+.mirissa-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+.mirissa-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+.mirissa-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.mirissa-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.mirissa-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+.mirissa-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+.mirissa-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.mirissa-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+@media (max-width:900px){
+    .mirissa-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+@media (max-width:600px){
+    .mirissa-banner{
+        height:300px;
+    }
+    .mirissa-title h1{
+        font-size:36px;
+    }
+    .mirissa-title p{
+        font-size:15px;
+    }
+    .mirissa-about{
+        width:90%;
+    }
+    .mirissa-places{
+        grid-template-columns:1fr;
+    }
+    .mirissa-card img{
+        height:210px;
+    }
+
+}
+.riverston-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("riverston-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.riverston-title{
+    color:white;
+}
+.riverston-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+.riverston-title p{
+    font-size:18px;
+}
+.riverston-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+.riverston-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+.riverston-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.riverston-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.riverston-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.riverston-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.riverston-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.riverston-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.riverston-card img:hover{
+    opacity:0.8;
+}
+
+.riverston-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.riverston-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.riverston-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.riverston-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.riverston-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.riverston-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+.riverston-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.riverston-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+@media (max-width:900px){
+    .riverston-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width:600px){
+
+    .riverston-banner{
+        height:300px;
+    }
+
+    .riverston-title h1{
+        font-size:36px;
+    }
+
+    .riverston-title p{
+        font-size:15px;
+    }
+
+    .riverston-about{
+        width:90%;
+    }
+
+    .riverston-places{
+        grid-template-columns:1fr;
+    }
+
+    .riverston-card img{
+        height:210px;
+    }
+
+}
+.adamspeak-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("adamspeak-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.adamspeak-title{
+    color:white;
+}
+
+.adamspeak-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.adamspeak-title p{
+    font-size:18px;
+}
+
+.adamspeak-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.adamspeak-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.adamspeak-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+
+.adamspeak-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.adamspeak-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.adamspeak-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.adamspeak-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.adamspeak-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.adamspeak-card img:hover{
+    opacity:0.8;
+}
+
+.adamspeak-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.adamspeak-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.adamspeak-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.adamspeak-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.adamspeak-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.adamspeak-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+.adamspeak-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+.adamspeak-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+@media (max-width:900px){
+
+    .adamspeak-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width:600px){
+
+    .adamspeak-banner{
+        height:300px;
+    }
+
+    .adamspeak-title h1{
+        font-size:36px;
+    }
+
+    .adamspeak-title p{
+        font-size:15px;
+    }
+
+    .adamspeak-about{
+        width:90%;
+    }
+
+    .adamspeak-places{
+        grid-template-columns:1fr;
+    }
+
+    .adamspeak-card img{
+        height:210px;
+    }
+
+}
+.colombo-banner{
+    width:100%;
+    height:400px;
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("colombo-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.colombo-title{
+    color:white;
+}
+
+.colombo-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.colombo-title p{
+    font-size:18px;
+}
+
+.colombo-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.colombo-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.colombo-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.colombo-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+.colombo-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.colombo-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.colombo-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.colombo-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.colombo-card img:hover{
+    opacity:0.8;
+}
+
+.colombo-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.colombo-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+.colombo-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.colombo-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.colombo-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.colombo-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+.colombo-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.colombo-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+@media (max-width:900px){
+
+    .colombo-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width:600px){
+
+    .colombo-banner{
+        height:300px;
+    }
+
+    .colombo-title h1{
+        font-size:36px;
+    }
+
+    .colombo-title p{
+        font-size:15px;
+    }
+
+    .colombo-about{
+        width:90%;
+    }
+
+    .colombo-places{
+        grid-template-columns:1fr;
+    }
+
+    .colombo-card img{
+        height:210px;
+    }
+
+}
+.negombo-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("negombo-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.negombo-title{
+    color:white;
+}
+.negombo-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.negombo-title p{
+    font-size:18px;
+}
+.negombo-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+.negombo-about h2{
+    color:#063b46;
+    font-size:30px;
+
+    margin-bottom:15px;
+}
+
+.negombo-about p{
+    color:#555;
+
+    font-size:16px;
+    line-height:1.8;
+}
+.negombo-section{
+    width:88%;
+
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.negombo-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.negombo-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.negombo-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.negombo-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.negombo-card img:hover{
+    opacity:0.8;
+}
+
+.negombo-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.negombo-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+.negombo-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.negombo-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.negombo-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.negombo-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.negombo-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.negombo-travel > h2{
+    color:#063b46;
+
+    font-size:30px;
+
+    text-align:center;
+
+    margin-bottom:35px;
+}
+
+@media (max-width:900px){
+
+    .negombo-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width:600px){
+
+    .negombo-banner{
+        height:300px;
+    }
+
+    .negombo-title h1{
+        font-size:36px;
+    }
+
+    .negombo-title p{
+        font-size:15px;
+    }
+
+    .negombo-about{
+        width:90%;
+    }
+
+    .negombo-places{
+        grid-template-columns:1fr;
+    }
+
+    .negombo-card img{
+        height:210px;
+    }
+
+}
+.kandy-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("kandy-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.kandy-title{
+    color:white;
+}
+
+.kandy-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.kandy-title p{
+    font-size:18px;
+}
+
+.kandy-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.kandy-about h2{
+    color:#063b46;
+    font-size:30px;
+
+    margin-bottom:15px;
+}
+
+.kandy-about p{
+    color:#555;
+
+    font-size:16px;
+    line-height:1.8;
+}
+
+.kandy-section{
+    width:88%;
+
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.kandy-section > h2{
+    color:#063b46;
+
+    font-size:30px;
+    text-align:center;
+
+    margin-bottom:35px;
+}
+
+.kandy-places{
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:30px;
+}
+
+.kandy-card{
+    background-color:white;
+
+    border:1px solid #eeeeee;
+    border-radius:8px;
+
+    padding:15px;
+}
+
+.kandy-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.kandy-card img:hover{
+    opacity:0.8;
+}
+
+.kandy-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.kandy-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.kandy-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.kandy-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+
+.kandy-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.kandy-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+.kandy-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.kandy-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+@media (max-width:900px){
+
+    .kandy-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width:600px){
+
+    .kandy-banner{
+        height:300px;
+    }
+
+    .kandy-title h1{
+        font-size:36px;
+    }
+
+    .kandy-title p{
+        font-size:15px;
+    }
+
+    .kandy-about{
+        width:90%;
+    }
+
+    .kandy-places{
+        grid-template-columns:1fr;
+    }
+
+    .kandy-card img{
+        height:210px;
+    }
+
+}
+.badulla-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("badulla-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.badulla-title{
+    color:white;
+}
+
+.badulla-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.badulla-title p{
+    font-size:18px;
+}
+.badulla-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.badulla-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.badulla-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.badulla-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.badulla-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.badulla-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.badulla-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.badulla-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.badulla-card img:hover{
+    opacity:0.8;
+}
+
+.badulla-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.badulla-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+.badulla-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.badulla-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.badulla-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.badulla-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+.badulla-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.badulla-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+@media (max-width:900px){
+
+    .badulla-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+@media (max-width:600px){
+
+    .badulla-banner{
+        height:300px;
+    }
+    .badulla-title h1{
+        font-size:36px;
+    }
+    .badulla-title p{
+        font-size:15px;
+    }
+    .badulla-about{
+        width:90%;
+    }
+    .badulla-places{
+        grid-template-columns:1fr;
+    }
+    .badulla-card img{
+        height:210px;
+    }
+
+}
+.bandarawela-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("bandarawela-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.bandarawela-title{
+    color:white;
+}
+
+.bandarawela-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.bandarawela-title p{
+    font-size:18px;
+}
+.bandarawela-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.bandarawela-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.bandarawela-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.bandarawela-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.bandarawela-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.bandarawela-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.bandarawela-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.bandarawela-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.bandarawela-card img:hover{
+    opacity:0.8;
+}
+
+.bandarawela-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.bandarawela-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.bandarawela-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.bandarawela-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.bandarawela-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.bandarawela-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+.bandarawela-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.bandarawela-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+@media (max-width:900px){
+
+    .bandarawela-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+@media (max-width:600px){
+
+    .bandarawela-banner{
+        height:300px;
+    }
+
+    .bandarawela-title h1{
+        font-size:36px;
+    }
+
+    .bandarawela-title p{
+        font-size:15px;
+    }
+
+    .bandarawela-about{
+        width:90%;
+    }
+
+    .bandarawela-places{
+        grid-template-columns:1fr;
+    }
+
+    .bandarawela-card img{
+        height:210px;
+    }
+
+}
+.haputale-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("haputale-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.haputale-title{
+    color:white;
+}
+
+.haputale-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.haputale-title p{
+    font-size:18px;
+}
+.haputale-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.haputale-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.haputale-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+
+.haputale-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.haputale-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.haputale-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.haputale-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.haputale-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.haputale-card img:hover{
+    opacity:0.8;
+}
+
+.haputale-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.haputale-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+.haputale-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.haputale-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.haputale-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.haputale-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.haputale-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.haputale-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+@media (max-width:900px){
+
+    .haputale-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+@media (max-width:600px){
+
+    .haputale-banner{
+        height:300px;
+    }
+
+    .haputale-title h1{
+        font-size:36px;
+    }
+
+    .haputale-title p{
+        font-size:15px;
+    }
+
+    .haputale-about{
+        width:90%;
+    }
+
+    .haputale-places{
+        grid-template-columns:1fr;
+    }
+
+    .haputale-card img{
+        height:210px;
+    }
+
+}
+.dambulla-banner{
+    width:100%;
+    height:400px;
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("dambulla-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.dambulla-title{
+    color:white;
+}
+
+.dambulla-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.dambulla-title p{
+    font-size:18px;
+}
+
+.dambulla-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.dambulla-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.dambulla-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+
+.dambulla-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.dambulla-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.dambulla-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.dambulla-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.dambulla-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.dambulla-card img:hover{
+    opacity:0.8;
+}
+
+.dambulla-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.dambulla-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.dambulla-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.dambulla-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+
+.dambulla-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.dambulla-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.dambulla-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.dambulla-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+@media (max-width:900px){
+
+    .dambulla-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width:600px){
+
+    .dambulla-banner{
+        height:300px;
+    }
+    .dambulla-title h1{
+        font-size:36px;
+    }
+
+    .dambulla-title p{
+        font-size:15px;
+    }
+
+    .dambulla-about{
+        width:90%;
+    }
+
+    .dambulla-places{
+        grid-template-columns:1fr;
+    }
+
+    .dambulla-card img{
+        height:210px;
+    }
+
+}
+.bentota-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("bentota-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.bentota-title{
+    color:white;
+}
+.bentota-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+.bentota-title p{
+    font-size:18px;
+}
+
+.bentota-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.bentota-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.bentota-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.bentota-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.bentota-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.bentota-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.bentota-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.bentota-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.bentota-card img:hover{
+    opacity:0.8;
+}
+
+.bentota-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.bentota-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.bentota-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.bentota-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+
+.bentota-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.bentota-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.bentota-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.bentota-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+@media (max-width:900px){
+
+    .bentota-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width:600px){
+
+    .bentota-banner{
+        height:300px;
+    }
+    .bentota-title h1{
+        font-size:36px;
+    }
+    .bentota-title p{
+        font-size:15px;
+    }
+    .bentota-about{
+        width:90%;
+    }
+    .bentota-places{
+        grid-template-columns:1fr;
+    }
+    .bentota-card img{
+        height:210px;
+    }
+
+}
+.kalpitiya-banner{
+    width:100%;
+    height:400px;
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("kalpitiya-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.kalpitiya-title{
+    color:white;
+}
+.kalpitiya-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+.kalpitiya-title p{
+    font-size:18px;
+}
+
+.kalpitiya-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.kalpitiya-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.kalpitiya-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.kalpitiya-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.kalpitiya-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.kalpitiya-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.kalpitiya-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.kalpitiya-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.kalpitiya-card img:hover{
+    opacity:0.8;
+}
+
+.kalpitiya-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.kalpitiya-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.kalpitiya-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.kalpitiya-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+
+.kalpitiya-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.kalpitiya-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.kalpitiya-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.kalpitiya-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+@media (max-width:900px){
+
+    .kalpitiya-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+@media (max-width:600px){
+
+    .kalpitiya-banner{
+        height:300px;
+    }
+
+    .kalpitiya-title h1{
+        font-size:36px;
+    }
+
+    .kalpitiya-title p{
+        font-size:15px;
+    }
+
+    .kalpitiya-about{
+        width:90%;
+    }
+
+    .kalpitiya-places{
+        grid-template-columns:1fr;
+    }
+
+    .kalpitiya-card img{
+        height:210px;
+    }
+
+}
+.knuckles-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("knuckles-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.knuckles-title{
+    color:white;
+}
+
+.knuckles-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.knuckles-title p{
+    font-size:18px;
+}
+.knuckles-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.knuckles-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.knuckles-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+
+.knuckles-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.knuckles-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.knuckles-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.knuckles-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.knuckles-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.knuckles-card img:hover{
+    opacity:0.8;
+}
+
+.knuckles-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.knuckles-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+.knuckles-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.knuckles-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+
+.knuckles-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.knuckles-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.knuckles-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.knuckles-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+@media (max-width:900px){
+
+    .knuckles-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width:600px){
+
+    .knuckles-banner{
+        height:300px;
+    }
+
+    .knuckles-title h1{
+        font-size:34px;
+    }
+
+    .knuckles-title p{
+        font-size:15px;
+    }
+
+    .knuckles-about{
+        width:90%;
+    }
+
+    .knuckles-places{
+        grid-template-columns:1fr;
+    }
+
+    .knuckles-card img{
+        height:210px;
+    }
+
+}
+.sinharaja-banner{
+    width:100%;
+    height:400px;
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("sinharaja-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.sinharaja-title{
+    color:white;
+}
+
+.sinharaja-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.sinharaja-title p{
+    font-size:18px;
+}
+.sinharaja-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.sinharaja-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.sinharaja-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.sinharaja-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.sinharaja-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.sinharaja-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.sinharaja-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.sinharaja-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.sinharaja-card img:hover{
+    opacity:0.8;
+}
+
+.sinharaja-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.sinharaja-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.sinharaja-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.sinharaja-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+
+.sinharaja-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.sinharaja-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.sinharaja-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.sinharaja-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+@media (max-width:900px){
+
+    .sinharaja-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width:600px){
+
+    .sinharaja-banner{
+        height:300px;
+    }
+
+    .sinharaja-title h1{
+        font-size:34px;
+    }
+
+    .sinharaja-title p{
+        font-size:15px;
+    }
+
+    .sinharaja-about{
+        width:90%;
+    }
+
+    .sinharaja-places{
+        grid-template-columns:1fr;
+    }
+
+    .sinharaja-card img{
+        height:210px;
+    }
+
+}
+.kitulgala-banner{
+    width:100%;
+    height:400px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("kitulgala-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.kitulgala-title{
+    color:white;
+}
+
+.kitulgala-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.kitulgala-title p{
+    font-size:18px;
+}
+
+.kitulgala-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.kitulgala-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.kitulgala-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.kitulgala-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.kitulgala-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.kitulgala-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.kitulgala-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.kitulgala-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.kitulgala-card img:hover{
+    opacity:0.8;
+}
+
+.kitulgala-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.kitulgala-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.kitulgala-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.kitulgala-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+
+.kitulgala-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.kitulgala-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.kitulgala-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.kitulgala-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+@media (max-width:900px){
+
+    .kitulgala-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+@media (max-width:600px){
+
+    .kitulgala-banner{
+        height:300px;
+    }
+
+    .kitulgala-title h1{
+        font-size:36px;
+    }
+
+    .kitulgala-title p{
+        font-size:15px;
+    }
+
+    .kitulgala-about{
+        width:90%;
+    }
+
+    .kitulgala-places{
+        grid-template-columns:1fr;
+    }
+
+    .kitulgala-card img{
+        height:210px;
+    }
+
+}
+.belihuloya-banner{
+    width:100%;
+    height:400px;
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.25),
+        rgba(0,0,0,0.25)
+    ),
+    url("belihuloya-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.belihuloya-title{
+    color:white;
+}
+
+.belihuloya-title h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.belihuloya-title p{
+    font-size:18px;
+}
+
+.belihuloya-about{
+    width:75%;
+    max-width:900px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.belihuloya-about h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.belihuloya-about p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
+.belihuloya-section{
+    width:88%;
+    margin:auto;
+    padding:30px 0 60px;
+}
+
+.belihuloya-section > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.belihuloya-places{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.belihuloya-card{
+    background-color:white;
+    border:1px solid #eeeeee;
+    border-radius:8px;
+    padding:15px;
+}
+
+.belihuloya-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    background-color:#f3f3f3;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.belihuloya-card img:hover{
+    opacity:0.8;
+}
+
+.belihuloya-card h3{
+    color:#063b46;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.belihuloya-card p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+.belihuloya-activities{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+    text-align:center;
+}
+
+.belihuloya-activities h2{
+    color:#063b46;
+    font-size:30px;
+    margin-bottom:35px;
+}
+.belihuloya-hotels{
+    width:88%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.belihuloya-hotels > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.belihuloya-travel{
+    background-color:#f5f7f6;
+    padding:55px 6%;
+}
+
+.belihuloya-travel > h2{
+    color:#063b46;
+    font-size:30px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+@media (max-width:900px){
+
+    .belihuloya-places{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+}
+@media (max-width:600px){
+
+    .belihuloya-banner{
+        height:300px;
+    }
+
+    .belihuloya-title h1{
+        font-size:36px;
+    }
+
+    .belihuloya-title p{
+        font-size:15px;
+    }
+
+    .belihuloya-about{
+        width:90%;
+    }
+
+    .belihuloya-places{
+        grid-template-columns:1fr;
+    }
+
+    .belihuloya-card img{
+        height:210px;
+    }
+
 }
