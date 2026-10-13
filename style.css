@@ -253,7 +253,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("destination.jpg");
+    url("destination\ bnner\ 1.jpg");
 
     background-size:cover;
     background-position:center;
@@ -379,7 +379,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("history-banner.jpg");
+    url("Sri\ Lanka’s\ Golden\ Heritage\ Panorama.png");
 
     background-size:cover;
     background-position:center;
@@ -550,7 +550,7 @@ body{
         rgba(0,0,0,0.20),
         rgba(0,0,0,0.20)
     ),
-    url("beach-banner.jpg");
+    url("beach\ banner.jpg");
 
     background-size:cover;
     background-position:center;
@@ -644,7 +644,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("nature-banner.jpg");
+    url("nature\ and\ wildlife.jpg");
 
     background-size:cover;
     background-position:center;
@@ -764,7 +764,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("ella-banner.jpg");
+    url("ella\ banner.jpg");
 
     background-size:cover;
     background-position:center;
@@ -1109,7 +1109,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("nuwara-banner.jpg");
+    url("nuwara\ eliya\ banner\ 1.jpg");
 
     background-size:cover;
     background-position:center;
@@ -1135,7 +1135,6 @@ body{
 }
 
 
-/* About */
 
 .nuwara-about{
     width:75%;
@@ -1161,7 +1160,7 @@ body{
 }
 
 
-/* Places */
+
 
 .nuwara-section{
     width:88%;
@@ -1309,7 +1308,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("trinco-banner.jpg");
+    url("trinco\ banner\ 1.jpg");
 
     background-size:cover;
     background-position:center;
@@ -1456,7 +1455,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("galle-banner.jpg");
+    url("galle\ banner1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -1599,7 +1598,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("jaffna-banner.jpg");
+    url("jaffna\ banner1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -1750,7 +1749,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("mirissa-banner.jpg");
+    url("mirissa\ banner\ 1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -1899,7 +1898,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("riverston-banner.jpg");
+    url("riverston\ banner1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -2063,7 +2062,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("adamspeak-banner.jpg");
+    url("adam\'s\ peak\ banner1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -2233,7 +2232,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("colombo-banner.jpg");
+    url("colombo\ banner1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -2402,7 +2401,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("negombo-banner.jpg");
+    url("negambo\ banner1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -2577,7 +2576,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("kandy-banner.jpg");
+    url("kandy\ banner\ 1.jpg");
 
     background-size:cover;
     background-position:center;
@@ -2761,7 +2760,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("badulla-banner.jpg");
+    url("badulla\ banner\ 1.jpg");
 
     background-size:cover;
     background-position:center;
@@ -2926,7 +2925,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("bandarawela-banner.jpg");
+    url("bandarawela\ banner\ 1.jpg");
 
     background-size:cover;
     background-position:center;
@@ -3095,7 +3094,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("haputale-banner.jpg");
+    url("haputhale\ banner\ 1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -3263,7 +3262,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("dambulla-banner.jpg");
+    url("dambulla\ banner\ 1.jpg");
 
     background-size:cover;
     background-position:center;
@@ -3436,7 +3435,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("bentota-banner.jpg");
+    url("bentota\ banner\ 1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -3600,7 +3599,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("kalpitiya-banner.jpg");
+    url("kalpitiya\ banner\ 1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -3769,7 +3768,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("knuckles-banner.jpg");
+    url("knuckles\ banner\ 1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -3940,7 +3939,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("sinharaja-banner.jpg");
+    url("sinharajaya\ banner\ 1.jpg");
 
     background-size:cover;
     background-position:center;
@@ -4112,7 +4111,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("kitulgala-banner.jpg");
+    url("kithulgala\ banner\ 1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
@@ -4282,7 +4281,7 @@ body{
         rgba(0,0,0,0.25),
         rgba(0,0,0,0.25)
     ),
-    url("belihuloya-banner.jpg");
+    url("belihuloy\ banner\ 1.jpg");
     background-size:cover;
     background-position:center;
     display:flex;
