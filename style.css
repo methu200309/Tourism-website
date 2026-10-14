@@ -4452,6 +4452,791 @@ body{
 
 
 
+/* =========================================
+   EXPLORE SRI LANKA - LIGHT GREEN THEME
+   
+========================================= */
+
+/* 1. Common colours */
+
+:root {
+    --dark-green: #123D32;
+    --main-green: #23845D;
+    --light-green: #A8D5B5;
+    --mint-bg: #F0F7F1;
+    --soft-green: #D9EBDD;
+    --text-dark: #24372E;
+    --text-light: #5D7065;
+    --white: #FFFFFF;
+    --border-green: #DCEADF;
+    --green-gradient: linear-gradient(135deg, #123D32, #23845D);
+    --button-gradient: linear-gradient(135deg, #23845D, #43A879);
+    --soft-gradient: linear-gradient(135deg, #F0F7F1, #E1F1E5);
+}
+
+/* 2. Main page background */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--mint-bg);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+::selection {
+    background: var(--light-green);
+    color: var(--dark-green);
+}
+
+/* 3. Header and navigation */
+
+.header {
+    background: var(--green-gradient);
+    padding: 20px 6%;
+    box-shadow: 0 5px 22px rgba(18, 61, 50, 0.16);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    color: var(--white);
+    letter-spacing: 0.3px;
+}
+
+.navbar {
+    gap: 25px;
+}
+
+.navbar a {
+    color: #F2FFF5;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #C8F0D3;
+    border-bottom-color: #C8F0D3;
+    transform: translateY(-2px);
+}
+
+/* 4. Home page hero */
+
+.hero {
+    position: relative;
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-content h1 {
+    line-height: 1.15;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.hero-content h3 {
+    color: #D8F5DE;
+}
+
+.hero-content p {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* 5. All main buttons */
+
+.explore-btn,
+.map-btn,
+.back-button a,
+.place a {
+    background: var(--button-gradient);
+    color: var(--white);
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    box-shadow: 0 5px 14px rgba(35, 132, 93, 0.20);
+    transition: all 0.3s ease;
+}
+
+.explore-btn {
+    padding: 14px 28px;
+}
+
+.map-btn {
+    padding: 10px 17px;
+    display: inline-block;
+}
+
+.place a {
+    display: inline-block;
+    padding: 9px 17px;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.explore-btn:hover,
+.map-btn:hover,
+.back-button a:hover,
+.place a:hover {
+    background: linear-gradient(135deg, #123D32, #176B49);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(18, 61, 50, 0.23);
+}
+
+/* 6. Section headings */
+
+.popular h2,
+.ella-section > h2,
+.nuwara-section > h2,
+.trinco-section > h2,
+.galle-section > h2,
+.jaffna-section > h2,
+.mirissa-section > h2,
+.riverston-section > h2,
+.adamspeak-section > h2,
+.colombo-section > h2,
+.negombo-section > h2,
+.kandy-section > h2,
+.badulla-section > h2,
+.bandarawela-section > h2,
+.haputale-section > h2,
+.dambulla-section > h2,
+.bentota-section > h2,
+.kalpitiya-section > h2,
+.knuckles-section > h2,
+.sinharaja-section > h2,
+.kitulgala-section > h2,
+.belihuloya-section > h2 {
+    color: var(--dark-green);
+}
+
+/* 7. Main content sections */
+
+.popular {
+    background: var(--mint-bg);
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.destination-container {
+    gap: 25px;
+}
+
+.features {
+    background: linear-gradient(135deg, #DCEFE0, #C2E2CC);
+    border: 1px solid #CDE5D2;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(18, 61, 50, 0.07);
+}
+
+.feature-box i {
+    color: var(--main-green);
+}
+
+.feature-box h3 {
+    color: var(--dark-green);
+}
+
+.feature-box p {
+    color: var(--text-light);
+}
+
+/* 8. Destination cards */
+
+.places {
+    background: var(--mint-bg);
+    align-items: stretch;
+}
+
+.place {
+    background: linear-gradient(145deg, #FFFFFF, #F5FAF5);
+    border: 1px solid var(--border-green);
+    border-radius: 16px;
+    padding: 14px;
+    box-shadow: 0 6px 20px rgba(18, 61, 50, 0.06);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.place:hover {
+    transform: translateY(-7px);
+    border-color: #A8D5B5;
+    box-shadow: 0 14px 28px rgba(18, 61, 50, 0.12);
+}
+
+.place h2 {
+    color: var(--dark-green);
+    margin: 14px 2px 8px;
+}
+
+.place p {
+    color: var(--text-light);
+    margin: 0 2px 15px;
+    flex-grow: 1;
+}
+
+.place a {
+    align-self: flex-start;
+    margin: 0 2px 3px;
+}
+
+/* 9. Keep all content images consistent */
+
+.destination-card img,
+.place img,
+.place > img,
+.beach-card img,
+.ella-card img,
+.nuwara-card img,
+.trinco-card img,
+.galle-card img,
+.jaffna-card img,
+.mirissa-card img,
+.riverston-card img,
+.adamspeak-card img,
+.colombo-card img,
+.negombo-card img,
+.kandy-card img,
+.badulla-card img,
+.bandarawela-card img,
+.haputale-card img,
+.dambulla-card img,
+.bentota-card img,
+.kalpitiya-card img,
+.knuckles-card img,
+.sinharaja-card img,
+.kitulgala-card img,
+.belihuloya-card img,
+.hotel-card img,
+.historical-image img,
+.nature-image img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 11px;
+    background: var(--soft-green);
+    transition: transform 0.4s ease,
+                filter 0.4s ease;
+}
+
+.destination-card img:hover,
+.place img:hover,
+.beach-card img:hover,
+.ella-card img:hover,
+.nuwara-card img:hover,
+.trinco-card img:hover,
+.galle-card img:hover,
+.jaffna-card img:hover,
+.mirissa-card img:hover,
+.riverston-card img:hover,
+.adamspeak-card img:hover,
+.colombo-card img:hover,
+.negombo-card img:hover,
+.kandy-card img:hover,
+.badulla-card img:hover,
+.bandarawela-card img:hover,
+.haputale-card img:hover,
+.dambulla-card img:hover,
+.bentota-card img:hover,
+.kalpitiya-card img:hover,
+.knuckles-card img:hover,
+.sinharaja-card img:hover,
+.kitulgala-card img:hover,
+.belihuloya-card img:hover,
+.hotel-card img:hover,
+.historical-image img:hover,
+.nature-image img:hover {
+    transform: scale(1.025);
+    filter: saturate(1.08);
+}
+
+/* 10. General destination cards */
+
+.beach-card,
+.ella-card,
+.nuwara-card,
+.trinco-card,
+.galle-card,
+.jaffna-card,
+.mirissa-card,
+.riverston-card,
+.adamspeak-card,
+.colombo-card,
+.negombo-card,
+.kandy-card,
+.badulla-card,
+.bandarawela-card,
+.haputale-card,
+.dambulla-card,
+.bentota-card,
+.kalpitiya-card,
+.knuckles-card,
+.sinharaja-card,
+.kitulgala-card,
+.belihuloya-card,
+.hotel-card {
+    background: linear-gradient(145deg, #FFFFFF, #F5FAF5);
+    border: 1px solid var(--border-green);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 6px 22px rgba(18, 61, 50, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.beach-card:hover,
+.ella-card:hover,
+.nuwara-card:hover,
+.trinco-card:hover,
+.galle-card:hover,
+.jaffna-card:hover,
+.mirissa-card:hover,
+.riverston-card:hover,
+.adamspeak-card:hover,
+.colombo-card:hover,
+.negombo-card:hover,
+.kandy-card:hover,
+.badulla-card:hover,
+.bandarawela-card:hover,
+.haputale-card:hover,
+.dambulla-card:hover,
+.bentota-card:hover,
+.kalpitiya-card:hover,
+.knuckles-card:hover,
+.sinharaja-card:hover,
+.kitulgala-card:hover,
+.belihuloya-card:hover,
+.hotel-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 13px 28px rgba(18, 61, 50, 0.11);
+}
+
+.beach-card h2,
+.ella-card h3,
+.nuwara-card h3,
+.trinco-card h3,
+.galle-card h3,
+.jaffna-card h3,
+.mirissa-card h3,
+.riverston-card h3,
+.adamspeak-card h3,
+.colombo-card h3,
+.negombo-card h3,
+.kandy-card h3,
+.badulla-card h3,
+.bandarawela-card h3,
+.haputale-card h3,
+.dambulla-card h3,
+.bentota-card h3,
+.kalpitiya-card h3,
+.knuckles-card h3,
+.sinharaja-card h3,
+.kitulgala-card h3,
+.belihuloya-card h3,
+.hotel-card h3 {
+    color: var(--dark-green);
+}
+
+.beach-card p,
+.ella-card p,
+.nuwara-card p,
+.trinco-card p,
+.galle-card p,
+.jaffna-card p,
+.mirissa-card p,
+.riverston-card p,
+.adamspeak-card p,
+.colombo-card p,
+.negombo-card p,
+.kandy-card p,
+.badulla-card p,
+.bandarawela-card p,
+.haputale-card p,
+.dambulla-card p,
+.bentota-card p,
+.kalpitiya-card p,
+.knuckles-card p,
+.sinharaja-card p,
+.kitulgala-card p,
+.belihuloya-card p,
+.hotel-card p {
+    color: var(--text-light);
+}
+
+/* 11. About and historical sections */
+
+.ella-about h2,
+.nuwara-about h2,
+.trinco-about h2,
+.galle-about h2,
+.jaffna-about h2,
+.mirissa-about h2,
+.riverston-about h2,
+.adamspeak-about h2,
+.colombo-about h2,
+.negombo-about h2,
+.kandy-about h2,
+.badulla-about h2,
+.bandarawela-about h2,
+.haputale-about h2,
+.dambulla-about h2,
+.bentota-about h2,
+.kalpitiya-about h2,
+.knuckles-about h2,
+.sinharaja-about h2,
+.kitulgala-about h2,
+.belihuloya-about h2,
+.historical-text h2 {
+    color: var(--dark-green);
+}
+
+.ella-about p,
+.nuwara-about p,
+.trinco-about p,
+.galle-about p,
+.jaffna-about p,
+.mirissa-about p,
+.riverston-about p,
+.adamspeak-about p,
+.colombo-about p,
+.negombo-about p,
+.kandy-about p,
+.badulla-about p,
+.bandarawela-about p,
+.haputale-about p,
+.dambulla-about p,
+.bentota-about p,
+.kalpitiya-about p,
+.knuckles-about p,
+.sinharaja-about p,
+.kitulgala-about p,
+.belihuloya-about p,
+.historical-text p {
+    color: var(--text-light);
+}
+
+/* 12. Activities and travel sections */
+
+.ella-activities,
+.ella-travel,
+.nuwara-activities,
+.nuwara-travel,
+.trinco-activities,
+.trinco-travel,
+.galle-activities,
+.galle-travel,
+.jaffna-activities,
+.jaffna-travel,
+.mirissa-activities,
+.mirissa-travel,
+.riverston-activities,
+.riverston-travel,
+.adamspeak-activities,
+.adamspeak-travel,
+.colombo-activities,
+.colombo-travel,
+.negombo-activities,
+.negombo-travel,
+.kandy-activities,
+.kandy-travel,
+.badulla-activities,
+.badulla-travel,
+.bandarawela-activities,
+.bandarawela-travel,
+.haputale-activities,
+.haputale-travel,
+.dambulla-activities,
+.dambulla-travel,
+.bentota-activities,
+.bentota-travel,
+.kalpitiya-activities,
+.kalpitiya-travel,
+.knuckles-activities,
+.knuckles-travel,
+.sinharaja-activities,
+.sinharaja-travel,
+.kitulgala-activities,
+.kitulgala-travel,
+.belihuloya-activities,
+.belihuloya-travel {
+    background: var(--soft-gradient);
+}
+
+.ella-activities h2,
+.ella-travel > h2,
+.nuwara-activities h2,
+.nuwara-travel > h2,
+.trinco-activities h2,
+.trinco-travel > h2,
+.galle-activities h2,
+.galle-travel > h2,
+.jaffna-activities h2,
+.jaffna-travel > h2,
+.mirissa-activities h2,
+.mirissa-travel > h2,
+.riverston-activities h2,
+.riverston-travel > h2,
+.adamspeak-activities h2,
+.adamspeak-travel > h2,
+.colombo-activities h2,
+.colombo-travel > h2,
+.negombo-activities h2,
+.negombo-travel > h2,
+.kandy-activities h2,
+.kandy-travel > h2,
+.badulla-activities h2,
+.badulla-travel > h2,
+.bandarawela-activities h2,
+.bandarawela-travel > h2,
+.haputale-activities h2,
+.haputale-travel > h2,
+.dambulla-activities h2,
+.dambulla-travel > h2,
+.bentota-activities h2,
+.bentota-travel > h2,
+.kalpitiya-activities h2,
+.kalpitiya-travel > h2,
+.knuckles-activities h2,
+.knuckles-travel > h2,
+.sinharaja-activities h2,
+.sinharaja-travel > h2,
+.kitulgala-activities h2,
+.kitulgala-travel > h2,
+.belihuloya-activities h2,
+.belihuloya-travel > h2 {
+    color: var(--dark-green);
+}
+
+.activity-box div,
+.travel-box {
+    background: linear-gradient(145deg, #FFFFFF, #F5FAF5);
+    border: 1px solid var(--border-green);
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(18, 61, 50, 0.05);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.activity-box div:hover,
+.travel-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(18, 61, 50, 0.10);
+}
+
+.activity-box i,
+.travel-box i,
+.hotel-location i {
+    color: var(--main-green);
+}
+
+.activity-box h3,
+.travel-box h3 {
+    color: var(--dark-green);
+}
+
+.activity-box p,
+.travel-box p {
+    color: var(--text-light);
+}
+
+/* 13. Historical and nature image rows */
+
+.historical-place,
+.nature-place {
+    border-bottom-color: var(--border-green);
+}
+
+.historical-text h3 {
+    color: var(--main-green);
+}
+
+.historical-text li {
+    color: var(--text-light);
+}
+
+/* 14. Destination and other page banners */
+
+.destination-banner,
+.historical-banner,
+.beach-banner,
+.nature-banner,
+.ella-banner,
+.nuwara-banner,
+.trinco-banner,
+.galle-banner,
+.jaffna-banner,
+.mirissa-banner,
+.riverston-banner,
+.adamspeak-banner,
+.colombo-banner,
+.negombo-banner,
+.kandy-banner,
+.badulla-banner,
+.bandarawela-banner,
+.haputale-banner,
+.dambulla-banner,
+.bentota-banner,
+.kalpitiya-banner,
+.knuckles-banner,
+.sinharaja-banner,
+.kitulgala-banner,
+.belihuloya-banner {
+    background-position: center;
+    background-size: cover;
+}
+
+/* 15. Footer */
+
+.footer {
+    background: var(--green-gradient);
+    color: var(--white);
+    padding: 35px 6%;
+}
+
+.footer-logo {
+    color: white;
+}
+
+.social a {
+    color: #F2FFF5;
+}
+
+.social a:hover {
+    color: #C8F0D3;
+}
+
+.copyright {
+    background: #0C2D25;
+    color: #D5E7DA;
+}
+
+/* 16. Smooth focus for keyboard users */
+
+a:focus-visible {
+    outline: 3px solid #69B98B;
+    outline-offset: 4px;
+}
+
+/* 17. Responsive adjustments */
+
+@media (max-width: 900px) {
+    .places {
+        gap: 22px;
+    }
+
+    .place {
+        padding: 12px;
+    }
+
+    .destination-card img,
+    .place img,
+    .beach-card img,
+    .ella-card img,
+    .nuwara-card img,
+    .trinco-card img,
+    .galle-card img,
+    .jaffna-card img,
+    .mirissa-card img,
+    .riverston-card img,
+    .adamspeak-card img,
+    .colombo-card img,
+    .negombo-card img,
+    .kandy-card img,
+    .badulla-card img,
+    .bandarawela-card img,
+    .haputale-card img,
+    .dambulla-card img,
+    .bentota-card img,
+    .kalpitiya-card img,
+    .knuckles-card img,
+    .sinharaja-card img,
+    .kitulgala-card img,
+    .belihuloya-card img,
+    .hotel-card img,
+    .historical-image img,
+    .nature-image img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 600px) {
+    .popular {
+        padding: 40px 5%;
+    }
+
+    .features {
+        margin: 20px 5% 45px;
+        padding: 25px 15px;
+        border-radius: 16px;
+    }
+
+    .places {
+        width: 90%;
+        gap: 22px;
+    }
+
+    .place {
+        padding: 13px;
+    }
+
+    .place:hover {
+        transform: translateY(-3px);
+    }
+
+    .destination-card img,
+    .place img,
+    .beach-card img,
+    .ella-card img,
+    .nuwara-card img,
+    .trinco-card img,
+    .galle-card img,
+    .jaffna-card img,
+    .mirissa-card img,
+    .riverston-card img,
+    .adamspeak-card img,
+    .colombo-card img,
+    .negombo-card img,
+    .kandy-card img,
+    .badulla-card img,
+    .bandarawela-card img,
+    .haputale-card img,
+    .dambulla-card img,
+    .bentota-card img,
+    .kalpitiya-card img,
+    .knuckles-card img,
+    .sinharaja-card img,
+    .kitulgala-card img,
+    .belihuloya-card img,
+    .hotel-card img,
+    .historical-image img,
+    .nature-image img {
+        height: 220px;
+    }
+
+    .footer {
+        padding: 30px 20px;
+    }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
 
 
 
